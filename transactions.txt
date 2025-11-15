@@ -1,0 +1,63 @@
+[ 05-09-2025 23:39:48 ] Deposited : 10000, New Balance : 10000
+[ 05-09-2025 23:39:54 ] Deposited : 1000, New Balance : 11000
+[ 05-09-2025 23:39:57 ] Deposited : 2500, New Balance : 13500
+[ 05-09-2025 23:40:02 ] Withdrawal : 3000, New Balance : 10500
+[ 05-09-2025 23:40:06 ] Deposited : 50000, New Balance : 60500
+[ 05-09-2025 23:40:08 ] Withdrawal : 2000, New Balance : 58500
+[ 05-09-2025 23:40:12 ] Withdrawal : 10000, New Balance : 48500
+[ 05-09-2025 23:40:30 ] Withdrawal : 18500, New Balance : 30000
+[ 05-09-2025 23:48:28 ] Deposited : 10000, New Balance : 10000
+[ 05-09-2025 23:48:39 ] Withdrawal : 10000, New Balance : 0
+Login [ 05-09-2025 23:53:53 ]
+[ 05-09-2025 23:54:02 ] Deposited : 100000, New Balance : 100000
+[ 05-09-2025 23:54:06 ] Withdrawal : 10000, New Balance : 90000
+Login [ 06-09-2025 00:08:08 ]
+[ 06-09-2025 00:08:20 ] Deposited : 20000, New Balance : 20000
+[ 06-09-2025 00:08:25 ] Deposited : 10000, New Balance : 30000
+[ 06-09-2025 00:08:31 ] Deposited : 30000, New Balance : 60000
+[ 06-09-2025 00:08:42 ] Withdrawal : 30000, New Balance : 30000
+[ 06-09-2025 00:08:57 ] Deposited : 70000, New Balance : 100000
+[ 06-09-2025 00:09:05 ] Withdrawal : 20000, New Balance : 80000
+[ 06-09-2025 00:09:08 ] Withdrawal : 20000, New Balance : 60000
+[ 06-09-2025 00:09:14 ] Withdrawal : 10000, New Balance : 50000
+Login [ 06-09-2025 00:11:04 ]
+[ 06-09-2025 00:11:13 ] Deposited : 1000000, New Balance : 1000000
+[ 06-09-2025 00:11:19 ] Withdrawal : 10000, New Balance : 990000
+[ 06-09-2025 00:11:25 ] Withdrawal : 10000, New Balance : 980000
+[ 06-09-2025 00:11:31 ] Withdrawal : 100000, New Balance : 880000
+[ 06-09-2025 00:11:56 ] Withdrawal : 800000, New Balance : 80000
+[ 06-09-2025 00:12:07 ] Withdrawal : 40000, New Balance : 40000
+Login [ 06-09-2025 00:16:41 ]
+[ 06-09-2025 00:16:55 ] Deposited : 50000, New Balance : 50000
+[ 06-09-2025 00:46:24 ] Deposited : 99999, New Balance : 99999
+[ 06-09-2025 00:57:48 ] Deposited : 100000, New Balance : 100000
+[ 06-09-2025 00:57:51 ] Withdrawal : 5000, New Balance : 95000
+[ 06-09-2025 00:58:01 ] Withdrawal : 90000, New Balance : 5000
+Login [ 06-09-2025 01:01:08 ]
+[ 06-09-2025 01:01:28 ] Deposited : 10000, New Balance : 10000
+Login [ 06-09-2025 01:16:27 ]
+[ 06-09-2025 01:16:50 ] Deposited : 10000, New Balance : 20000
+[ 06-09-2025 01:16:55 ] Deposited : 10000, New Balance : 30000
+[ 06-09-2025 01:17:01 ] Withdrawal : 10000, New Balance : 20000
+Login [ 06-09-2025 02:13:04 ]
+Login [ 06-09-2025 02:18:56 ]
+[ 06-09-2025 02:19:36 ] Deposited : 40000, New Balance : 100000
+Login [ 07-09-2025 12:32:06 ]
+[ 07-09-2025 12:32:35 ] Deposited : 700000, New Balance : 750000
+Login [ 07-09-2025 12:49:43 ]
+[ 07-09-2025 12:51:19 ] Deposited : 5000, New Balance : 5000
+[ 07-09-2025 12:51:31 ] Deposited : 5000, New Balance : 10000
+[ 07-09-2025 12:52:34 ] Withdrawal : 5000, New Balance : 5000
+Login [ 07-09-2025 12:55:22 ]
+[ 07-09-2025 12:55:59 ] Deposited : 10000, New Balance : 12000
+[ 07-09-2025 12:56:09 ] Deposited : 8000, New Balance : 20000
+[ 07-09-2025 12:56:22 ] Deposited : 80000, New Balance : 100000
+[ 07-09-2025 12:56:35 ] Withdrawal : 20000, New Balance : 80000
+[ 07-09-2025 12:56:44 ] Withdrawal : 80000, New Balance : 0
+[ 07-09-2025 12:57:23 ] Deposited : 100000, New Balance : 100000
+Login [ 07-09-2025 13:01:16 ]
+[ 07-09-2025 13:03:00 ] Withdrawal : 199, New Balance : 101
+[ 07-09-2025 13:03:23 ] Deposited : 1899, New Balance : 2000
+[ 07-09-2025 13:03:32 ] Deposited : 9999999, New Balance : 10001999
+[ 07-09-2025 13:03:35 ] Deposited : 1, New Balance : 10002000
+[ 07-09-2025 13:03:55 ] Withdrawal : 10002000, New Balance : 0
